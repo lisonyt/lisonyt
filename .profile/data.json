@@ -1,5 +1,5 @@
 {
- "key": "3750dab7",
+ "key": "61257596",
  "stars": 0,
  "contributions": 9,
  "repos": 4,
@@ -117,9 +117,13 @@
    {
     "c": 1,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
