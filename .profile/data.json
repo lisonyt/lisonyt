@@ -1,5 +1,5 @@
 {
- "key": "c3be9610",
+ "key": "c176042c",
  "stars": 0,
  "contributions": 28,
  "repos": 5,
@@ -117,14 +117,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
